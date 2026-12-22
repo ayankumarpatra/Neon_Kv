@@ -1,0 +1,168 @@
+@import "tailwindcss";
+
+@theme {
+    --color-ink: #101d2b;
+    --color-gold: #cb930b;
+    --font-sans: "Aptos", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer components {
+    .site-width {
+        @apply mx-auto w-full max-w-350 px-5 sm:px-8 lg:px-12;
+    }
+
+    .nav-label {
+        @apply inline-block border-b-2 border-transparent py-1 transition-transform duration-200 motion-safe:hover:scale-105;
+    }
+
+    .nav-label[aria-current="location"] {
+        @apply border-gold;
+    }
+
+    .mobile-menu summary::-webkit-details-marker {
+        display: none;
+    }
+
+    .hero-image {
+        @apply absolute inset-0 h-full w-full object-cover object-[64%_46%] opacity-0 transition-opacity duration-700 motion-reduce:transition-none;
+    }
+
+    .hero-image.is-previous {
+        @apply z-1 opacity-100 transition-none;
+    }
+
+    .hero-image.is-visible {
+        @apply z-2 opacity-100;
+    }
+
+    .hero-media::after {
+        content: "";
+        position: absolute;
+        z-index: 3;
+        inset: 0;
+        background: linear-gradient(90deg, rgb(10 23 36 / 96%), rgb(10 23 36 / 68%) 42%, rgb(10 23 36 / 10%) 100%);
+    }
+
+    .action {
+        @apply inline-flex min-h-11 items-center justify-center gap-2.5 rounded-md px-4 py-2.5 text-sm font-bold transition duration-200 motion-safe:hover:-translate-y-0.5 active:translate-y-0 disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:translate-y-0;
+    }
+
+    .slide-button {
+        @apply min-h-9 cursor-pointer rounded-full border border-white/35 bg-ink/40 px-3 text-xs font-semibold text-white transition-colors hover:border-white aria-pressed:border-yellow-300 aria-pressed:bg-yellow-300 aria-pressed:text-ink;
+    }
+
+    .field {
+        @apply block text-sm font-semibold;
+    }
+
+    .field :is(input, select, textarea) {
+        @apply mt-1 block w-full rounded-md border border-slate-300 bg-white px-2.5 py-2 text-sm font-normal text-ink placeholder:text-slate-500;
+    }
+
+    .highlight {
+        @apply flex items-center gap-3.5 py-4 sm:py-5;
+    }
+
+    .highlight > svg {
+        @apply size-9 shrink-0 rounded-md bg-yellow-100 p-2;
+    }
+
+    .portfolio-card {
+        @apply relative isolate min-h-51 overflow-hidden rounded-lg border border-slate-200 bg-white;
+    }
+
+    .portfolio-card:has(.portfolio-preview[aria-pressed="true"]) {
+        --portfolio-media-opacity: 1;
+        --portfolio-reveal-delay: 100ms;
+        --portfolio-heading: white;
+        --portfolio-description: var(--color-slate-100);
+    }
+
+    @media (hover: hover) {
+        .portfolio-card:hover {
+            --portfolio-media-opacity: 1;
+            --portfolio-reveal-delay: 100ms;
+            --portfolio-heading: white;
+            --portfolio-description: var(--color-slate-100);
+        }
+
+        .portfolio-grid:has(.portfolio-card:hover) .portfolio-card:not(:hover) {
+            --portfolio-media-opacity: initial;
+            --portfolio-reveal-delay: initial;
+            --portfolio-heading: initial;
+            --portfolio-description: initial;
+        }
+    }
+
+    .portfolio-media {
+        @apply pointer-events-none absolute inset-0 bg-ink;
+        opacity: var(--portfolio-media-opacity, 0);
+    }
+
+    .portfolio-media img {
+        @apply h-full w-full object-cover object-center;
+    }
+
+    .portfolio-media::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(110deg, rgb(10 23 36 / 93%), rgb(10 23 36 / 69%));
+    }
+
+    .portfolio-copy {
+        @apply relative p-5 sm:p-6;
+        color: var(--portfolio-heading, var(--color-ink));
+    }
+
+    .portfolio-copy p {
+        color: var(--portfolio-description, var(--color-slate-600));
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+        .portfolio-media {
+            transition: opacity 440ms ease-in-out var(--portfolio-reveal-delay, 0ms);
+        }
+
+        .portfolio-copy,
+        .portfolio-copy p {
+            transition: color 0s calc(var(--portfolio-reveal-delay, 0ms) + 220ms);
+        }
+    }
+
+    #procurement article:hover,
+    .network-benefit:hover {
+        background-image: linear-gradient(115deg, #f5fbf6, #dcefe1);
+    }
+
+    #customs-compliance li:hover {
+        background-image: linear-gradient(115deg, #fffdf5, #fff4ce);
+    }
+
+    .trade-timeline-step {
+        @apply relative grid grid-cols-[2.25rem_minmax(0,1fr)] items-start gap-4 pb-6 last:pb-0;
+    }
+
+    .trade-timeline-step:not(:last-child)::after {
+        content: "";
+        position: absolute;
+        left: calc(1.125rem - 0.5px);
+        top: 2.25rem;
+        bottom: 0;
+        width: 1px;
+        background-color: var(--color-yellow-200);
+    }
+
+    .trade-timeline-number {
+        @apply grid size-9 place-items-center rounded-full bg-yellow-100 text-sm font-bold;
+    }
+
+    .highlight small {
+        @apply block text-sm text-slate-600;
+    }
+}
+
+:focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 3px;
+}

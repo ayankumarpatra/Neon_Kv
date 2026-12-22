@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore cross-border trade and freight services with Neon, an international import and export business.">
+    <link rel="icon" href="./assets/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles.css">
+    <title>Neon | International Trade &amp; Logistics</title>
+</head>
+<body class="bg-white text-ink antialiased">
+    <div id="home">
+        <svg class="absolute size-0" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <symbol id="icon-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18Z"/></symbol>
+            <symbol id="icon-ship" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m3 13 9-4 9 4-3 6H6l-3-6ZM6 12V7h12v5M12 7V3M12 9v6M3 21c1.5 0 1.5-2 3-2s1.5 2 3 2 1.5-2 3-2 1.5 2 3 2 1.5-2 3-2 1.5 2 3 2"/></symbol>
+            <symbol id="icon-plane" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.8 2.8 0 0 1 4 4l-5 5 3 7-2 2-5-5-3 3v2l-2 1-2-4-4-2 1-2h2l3-3-5-5 2-2 7 3 6-4Z"/></symbol>
+            <symbol id="icon-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5h13v12H2zM15 9h4l3 4v4h-7"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></symbol>
+            <symbol id="icon-warehouse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V8l9-5 9 5v13H3Zm4 0V11h10v10M7 15h10M7 18h10"/></symbol>
+            <symbol id="icon-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9l-6-6Zm0 0v6h6m-10 6 2 2 4-4"/></symbol>
+            <symbol id="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+            <symbol id="icon-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M8 6h10v10"/></symbol>
+            <symbol id="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+            <symbol id="icon-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></symbol>
+            <symbol id="icon-wheat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 19 5M5 15c-2-4 0-7 1-8 2 2 3 4 2 6m0 3c3 1 5 0 7-2-2-2-4-2-6-1m2-4c-1-3 0-5 2-7 2 2 3 4 2 6m0 2c3 1 5 0 7-2-2-2-4-3-6-2"/></symbol>
+            <symbol id="icon-settings" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 0 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-1.8-.3 1.6 1.6 0 0 0-1 1.5v.2a2 2 0 0 1-4 0v-.2A1.6 1.6 0 0 0 9 19.4a1.6 1.6 0 0 0-1.8.3l-.1.1a2 2 0 0 1-2.8-2.8l.1-.1a1.6 1.6 0 0 0 .3-1.8 1.6 1.6 0 0 0-1.5-1h-.2a2 2 0 0 1 0-4h.2A1.6 1.6 0 0 0 4.6 9a1.6 1.6 0 0 0-.3-1.8l-.1-.1A2 2 0 0 1 7 4.3l.1.1a1.6 1.6 0 0 0 1.8.3 1.6 1.6 0 0 0 1.1-1.5V3a2 2 0 0 1 4 0v.2A1.6 1.6 0 0 0 15 4.6a1.6 1.6 0 0 0 1.8-.3l.1-.1a2 2 0 0 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0-.3 1.8 1.6 1.6 0 0 0 1.5 1.1h.2a2 2 0 0 1 0 4h-.2a1.6 1.6 0 0 0-1.4 1Z"/></symbol>
+            <symbol id="icon-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5"/></symbol>
+            <symbol id="icon-zap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m13 2-9 12h7l-1 8 10-12h-7l1-8Z"/></symbol>
+            <symbol id="icon-shopping" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l2 4v8H3v-8l2-4Zm-2 4h18M8 9V7a4 4 0 0 1 8 0v2"/></symbol>
+            <symbol id="icon-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5v8l-9 5-9-5V8l9-5Zm-9 5 9 5 9-5m-9 5v8m-4-15 9 5"/></symbol>
+            <symbol id="icon-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></symbol>
+            <symbol id="icon-message" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H4l1.5-4a8.5 8.5 0 1 1 15.5-4.5ZM8 10h8m-8 4h6"/></symbol>
+            <symbol id="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></symbol>
+        </svg>
+
+        <!-- Corporate header and navigation -->
+        <div class="sticky top-0 z-30 border-t-4 border-gold bg-white shadow-sm">
+            <header class="site-width flex min-h-19 items-center justify-between gap-6">
+                <a href="" class="inline-flex shrink-0 items-center gap-3 rounded-sm" aria-label="Neon home">
+                    <img src="./assets/logo.svg" width="40" height="40" alt="">
+                    <span class="leading-none">
+                        <span class="block text-[1.7rem] font-extrabold tracking-tight">NEON</span>
+                        <span class="mt-1 block text-[0.61rem] font-bold tracking-[0.16em] text-slate-600">GLOBAL TRADE</span>
+                    </span>
+                </a>
+                <details class="mobile-menu md:hidden">
+                    <summary class="flex cursor-pointer items-center gap-2 rounded-md border border-slate-200 px-3 py-2 text-sm font-semibold">
+                        <svg class="size-5" aria-hidden="true"><use href="#icon-menu"></use></svg> Menu
+                    </summary>
+                    <nav class="absolute inset-x-0 top-full border-t border-slate-200 bg-white shadow-md" aria-label="Mobile navigation">
+                        <ul class="site-width grid grid-cols-2 gap-4 py-5 text-sm font-semibold">
+                            <li><a class="nav-label" href="#home" aria-current="location">Home</a></li>
+                            <li><a class="nav-label" href="#why-neon">About Us</a></li>
+                            <li><a class="nav-label" href="#products">Products</a></li>
+                            <li><a class="nav-label" href="#services">Services</a></li>
+                            <li><a class="nav-label" href="#global-network">Global Network</a></li>
+                            <li><a class="nav-label" href="#business-enquiry">Contact</a></li>
+                        </ul>
+                    </nav>
+                </details>
+                <nav class="hidden md:block" aria-label="Main navigation">
+                    <ul class="flex flex-wrap items-center justify-end gap-x-6 gap-y-2 text-sm font-semibold lg:gap-x-9">
+                        <li><a class="nav-label" href="#home" aria-current="location">Home</a></li>
+                        <li><a class="nav-label" href="#why-neon">About Us</a></li>
+                        <li><a class="nav-label" href="#products">Products</a></li>
+                        <li><a class="nav-label" href="#services">Services</a></li>
+                        <li><a class="nav-label" href="#global-network">Global Network</a></li>
+                        <li><a class="nav-label" href="#business-enquiry">Contact</a></li>
+                    </ul>
+                </nav>
+            </header>
+        </div>
+
+        <main>
+            <!-- Global trade hero section -->
+            <div class="relative bg-ink text-white">
+                <section aria-labelledby="hero-title">
+                    <div class="hero-media absolute inset-0 isolate overflow-hidden" aria-hidden="true">
+                        <img class="hero-image is-visible" src="./assets/hero-sea.webp" alt="" width="1536" height="1024" fetchpriority="high">
+                        <img class="hero-image" src="./assets/hero-air.webp" alt="" width="1536" height="1024" loading="lazy">
+                        <img class="hero-image" src="./assets/hero-land.webp" alt="" width="1536" height="1024" loading="lazy">
+                        <img class="hero-image" src="./assets/hero-multimodal.webp" alt="" width="1536" height="1024" loading="lazy">
+                    </div>
+                    <div class="site-width relative grid items-center gap-12 pt-14 pb-9 lg:min-h-145 lg:grid-cols-[minmax(0,1fr)_23rem] lg:gap-12 lg:pt-17 lg:pb-12 xl:grid-cols-[minmax(0,1fr)_25rem]">
+                        <div>
+                            <p class="mb-6 flex items-center gap-2.5 text-xs font-bold uppercase tracking-[0.19em] text-yellow-300">
+                                <svg class="size-4" aria-hidden="true"><use href="#icon-globe"></use></svg> International Trade &amp; Logistics
+                            </p>
+                            <h1 id="hero-title" class="max-w-2xl text-5xl leading-[1.03] font-bold tracking-[-0.055em] sm:text-6xl xl:text-7xl">
+                                Global trade <span class="block text-yellow-300">starts here.</span>
+                            </h1>
+                            <p class="mt-6 max-w-md text-base leading-relaxed text-slate-100 sm:text-lg">
+                                Neon is an international import and export business. Explore freight options and plan how to move goods between suppliers, ports and destination markets.
+                            </p>
+                            <div class="mt-8 flex flex-wrap gap-3">
+                                <a class="action bg-yellow-300 text-ink hover:bg-yellow-200" href="#shipment-enquiry">Plan a shipment <svg class="size-4" aria-hidden="true"><use href="#icon-arrow"></use></svg></a>
+                                <a class="action border border-white/50 bg-ink/40 text-white hover:bg-ink/80" href="#services">Explore services <svg class="size-4" aria-hidden="true"><use href="#icon-up"></use></svg></a>
+                            </div>
+                            <div class="mt-8 flex flex-wrap items-center gap-2" id="slide-controls" role="group" aria-label="Shipping visuals" hidden>
+                                <button type="button" class="slide-button" data-slide="0" aria-pressed="true">Sea freight</button>
+                                <button type="button" class="slide-button" data-slide="1" aria-pressed="false">Air freight</button>
+                                <button type="button" class="slide-button" data-slide="2" aria-pressed="false">Land freight</button>
+                                <button type="button" class="slide-button" data-slide="3" aria-pressed="false">Multimodal</button>
+                                <button type="button" class="slide-button grid size-9 place-items-center px-0" id="slide-playback" aria-label="Pause automatic slides">
+                                    <svg data-pause-icon class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <rect x="6" y="4" width="4" height="16"></rect>
+                                        <rect x="14" y="4" width="4" height="16"></rect>
+                                    </svg>
+                                    <svg data-play-icon class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+                                        <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        <div id="shipment-enquiry" class="scroll-mt-24 self-center rounded-xl border border-white/70 bg-white p-5 text-ink shadow-xl sm:p-7">
+                            <h2 class="text-[1.65rem] leading-tight font-bold tracking-tight">Shipment enquiry</h2>
+                            <p class="mt-1.5 text-sm leading-relaxed text-slate-600" id="enquiry-help">Prepare a brief with your route, cargo and preferred transport.</p>
+                            <form id="enquiry-form" class="mt-5 space-y-3.5" aria-describedby="enquiry-help">
+                                <div class="grid gap-3.5 sm:grid-cols-2">
+                                    <label class="field">Origin<input name="origin" placeholder="City or port" required maxlength="120"></label>
+                                    <label class="field">Destination<input name="destination" placeholder="City or port" required maxlength="120"></label>
+                                </div>
+                                <label class="field">Trade direction
+                                    <select name="direction" required>
+                                        <option value="">Select direction</option>
+                                        <option>Export</option>
+                                        <option>Import</option>
+                                    </select>
+                                </label>
+                                <label class="field">Transport mode
+                                    <select name="mode" required>
+                                        <option value="">Select a mode</option>
+                                        <option>Sea freight</option>
+                                        <option>Air freight</option>
+                                        <option>Road freight</option>
+                                        <option>Multimodal transport</option>
+                                        <option>Help me choose</option>
+                                    </select>
+                                </label>
+                                <label class="field">Cargo details <span class="font-normal text-slate-600">(optional)</span>
+                                    <textarea name="cargo" rows="2" maxlength="1000" placeholder="Goods, weight or target shipping date"></textarea>
+                                </label>
+                                <button class="action w-full bg-yellow-300 text-ink hover:bg-yellow-200" type="submit" disabled>Download enquiry brief <svg class="size-4" aria-hidden="true"><use href="#icon-download"></use></svg></button>
+                                <p id="enquiry-status" class="text-center text-sm text-slate-700 empty:hidden" role="status"></p>
+                                <noscript><p class="text-sm text-slate-700">Enable JavaScript to download your enquiry brief.</p></noscript>
+                            </form>
+                        </div>
+                    </div>
+                    <div class="relative border-y border-yellow-200 bg-yellow-50 text-ink">
+                        <ul class="site-width grid divide-y divide-yellow-200 sm:grid-cols-3 sm:divide-x sm:divide-y-0">
+                            <li class="highlight sm:pr-5"><svg class="size-9" aria-hidden="true"><use href="#icon-up"></use></svg> <span><strong>Export</strong><small>Outbound trade and freight</small></span></li>
+                            <li class="highlight sm:px-5 lg:px-8"><svg class="size-9" aria-hidden="true"><use href="#icon-globe"></use></svg> <span><strong>Import</strong><small>Inbound trade and clearance</small></span></li>
+                            <li class="highlight sm:pl-5 lg:pl-8"><svg class="size-9" aria-hidden="true"><use href="#icon-ship"></use></svg> <span><strong>Logistics</strong><small>Sea, air and land transport</small></span></li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Our services -->
+            <div id="services" class="scroll-mt-19 bg-white">
+                <section class="site-width py-14 lg:py-19" aria-labelledby="services-title">
+                    <div class="grid items-stretch gap-8 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-12">
+                        <div>
+                            <div class="mb-8 max-w-2xl">
+                                <h2 id="services-title" class="text-3xl font-bold tracking-tight sm:text-4xl">
+                                    Our Services
+                                </h2>
+                                <p class="mt-4 max-w-xl text-base leading-relaxed text-slate-600">Explore the freight, storage and customs services involved in moving goods from origin to destination.</p>
+                            </div>
+                            <div class="grid gap-4 sm:grid-cols-2">
+                                <article class="rounded-lg border border-slate-200 bg-white p-5 transition-colors hover:border-gold">
+                                    <div class="mb-5 grid size-11 place-items-center rounded-md bg-yellow-100 text-ink"><svg class="size-6" aria-hidden="true"><use href="#icon-ship"></use></svg></div>
+                                    <h3 class="text-base leading-tight font-bold">Sea Freight</h3>
+                                    <p class="mt-2 text-sm leading-relaxed text-slate-600">Containerised ocean transport for shipments where capacity and shipping cost shape the route.</p>
+                                </article>
+                                <article class="rounded-lg border border-slate-200 bg-white p-5 transition-colors hover:border-gold">
+                                    <div class="mb-5 grid size-11 place-items-center rounded-md bg-yellow-100 text-ink"><svg class="size-6" aria-hidden="true"><use href="#icon-plane"></use></svg></div>
+                                    <h3 class="text-base leading-tight font-bold">Air Freight</h3>
+                                    <p class="mt-2 text-sm leading-relaxed text-slate-600">Air cargo for time-sensitive goods when a shorter transit window matters.</p>
+                                </article>
+                                <article class="rounded-lg border border-slate-200 bg-white p-5 transition-colors hover:border-gold">
+                                    <div class="mb-5 grid size-11 place-items-center rounded-md bg-yellow-100 text-ink"><svg class="size-6" aria-hidden="true"><use href="#icon-truck"></use></svg></div>
+                                    <h3 class="text-base leading-tight font-bold">Land Transportation</h3>
+                                    <p class="mt-2 text-sm leading-relaxed text-slate-600">Road freight connecting ports, airports, warehouses and delivery points.</p>
+                                </article>
+                                <article class="rounded-lg border border-slate-200 bg-white p-5 transition-colors hover:border-gold">
+                                    <div class="mb-5 grid size-11 place-items-center rounded-md bg-yellow-100 text-ink"><svg class="size-6" aria-hidden="true"><use href="#icon-layers"></use></svg></div>
+                                    <h3 class="text-base leading-tight font-bold">Multimodal Transport</h3>
+                                    <p class="mt-2 text-sm leading-relaxed text-slate-600">Combine transport modes to coordinate a shipment from pickup through terminal transfers to final delivery.</p>
+                                </article>
+                                <article class="rounded-lg border border-slate-200 bg-white p-5 transition-colors hover:border-gold">
+                                    <div class="mb-5 grid size-11 place-items-center rounded-md bg-yellow-100 text-ink"><svg class="size-6" aria-hidden="true"><use href="#icon-warehouse"></use></svg></div>
+                                    <h3 class="text-base leading-tight font-bold">Warehouse &amp; Distribution</h3>
+                                    <p class="mt-2 text-sm leading-relaxed text-slate-600">Storage, consolidation and dispatch between inbound freight and final delivery.</p>
+                                </article>
+                                <article class="rounded-lg border border-slate-200 bg-white p-5 transition-colors hover:border-gold">
+                                    <div class="mb-5 grid size-11 place-items-center rounded-md bg-yellow-100 text-ink"><svg class="size-6" aria-hidden="true"><use href="#icon-file"></use></svg></div>
+                                    <h3 class="text-base leading-tight font-bold">Customs Clearance</h3>
+                                    <p class="mt-2 text-sm leading-relaxed text-slate-600">Documentation and clearance coordination for goods crossing international borders.</p>
+                                </article>
+                            </div>
+                        </div>
+                        <div class="relative aspect-[5/4] max-h-100 overflow-hidden rounded-lg bg-slate-100 lg:aspect-auto lg:min-h-115 lg:max-h-none">
+                            <img class="absolute inset-0 h-full w-full object-cover" src="./assets/services-doorstep-delivery.webp" alt="A courier outside an open front door handing a parcel to a woman inside her home" width="960" height="1200" loading="lazy" decoding="async">
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Global product portfolio -->
+            <div id="products" class="scroll-mt-19 border-y border-slate-200 bg-slate-50">
+                <section class="site-width py-14 lg:py-19" aria-labelledby="portfolio-title">
+                    <div class="mb-8 max-w-2xl">
+                        <h2 id="portfolio-title" class="text-3xl font-bold tracking-tight sm:text-4xl">
+                            Explore Our Global Product Portfolio
+                        </h2>
+                        <p class="mt-4 max-w-xl text-base leading-relaxed text-slate-600">Explore product categories for cross-border sourcing, from agricultural commodities and manufacturing inputs to finished retail goods.</p>
+                    </div>
+                    <div class="portfolio-grid grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+                        <article class="portfolio-card">
+                            <div class="portfolio-media" aria-hidden="true">
+                                <img src="./assets/portfolio-agriculture.webp" alt="" width="900" height="600" loading="lazy" decoding="async">
+                            </div>
+                            <div class="portfolio-copy">
+                                <button type="button" class="portfolio-preview mb-4 grid size-11 cursor-pointer place-items-center rounded-md bg-yellow-100 text-ink aria-pressed:bg-yellow-300 disabled:cursor-default" aria-labelledby="portfolio-photo-label product-agriculture" aria-pressed="false" disabled>
+                                    <svg class="size-6" aria-hidden="true"><use href="#icon-wheat"></use></svg>
+                                </button>
+                                <h3 id="product-agriculture" class="text-lg leading-tight font-bold">Agricultural Products</h3>
+                                <p class="mt-2 text-sm leading-relaxed">Grains, pulses, oilseeds and other agricultural commodities.</p>
+                            </div>
+                        </article>
+                        <article class="portfolio-card">
+                            <div class="portfolio-media" aria-hidden="true">
+                                <img src="./assets/portfolio-machinery.webp" alt="" width="900" height="600" loading="lazy" decoding="async">
+                            </div>
+                            <div class="portfolio-copy">
+                                <button type="button" class="portfolio-preview mb-4 grid size-11 cursor-pointer place-items-center rounded-md bg-yellow-100 text-ink aria-pressed:bg-yellow-300 disabled:cursor-default" aria-labelledby="portfolio-photo-label product-machinery" aria-pressed="false" disabled>
+                                    <svg class="size-6" aria-hidden="true"><use href="#icon-settings"></use></svg>
+                                </button>
+                                <h3 id="product-machinery" class="text-lg leading-tight font-bold">Industrial Machinery</h3>
+                                <p class="mt-2 text-sm leading-relaxed">Production equipment, tools and spare parts for industrial operations.</p>
+                            </div>
+                        </article>
+                        <article class="portfolio-card">
+                            <div class="portfolio-media" aria-hidden="true">
+                                <img src="./assets/portfolio-textiles.webp" alt="" width="900" height="600" loading="lazy" decoding="async">
+                            </div>
+                            <div class="portfolio-copy">
+                                <button type="button" class="portfolio-preview mb-4 grid size-11 cursor-pointer place-items-center rounded-md bg-yellow-100 text-ink aria-pressed:bg-yellow-300 disabled:cursor-default" aria-labelledby="portfolio-photo-label product-textiles" aria-pressed="false" disabled>
+                                    <svg class="size-6" aria-hidden="true"><use href="#icon-layers"></use></svg>
+                                </button>
+                                <h3 id="product-textiles" class="text-lg leading-tight font-bold">Textiles &amp; Garments</h3>
+                                <p class="mt-2 text-sm leading-relaxed">Fabrics, finished garments and other textile goods.</p>
+                            </div>
+                        </article>
+                        <article class="portfolio-card">
+                            <div class="portfolio-media" aria-hidden="true">
+                                <img src="./assets/portfolio-electronics.webp" alt="" width="900" height="600" loading="lazy" decoding="async">
+                            </div>
+                            <div class="portfolio-copy">
+                                <button type="button" class="portfolio-preview mb-4 grid size-11 cursor-pointer place-items-center rounded-md bg-yellow-100 text-ink aria-pressed:bg-yellow-300 disabled:cursor-default" aria-labelledby="portfolio-photo-label product-electronics" aria-pressed="false" disabled>
+                                    <svg class="size-6" aria-hidden="true"><use href="#icon-zap"></use></svg>
+                                </button>
+                                <h3 id="product-electronics" class="text-lg leading-tight font-bold">Electronics &amp; Electrical Products</h3>
+                                <p class="mt-2 text-sm leading-relaxed">Electrical components, equipment and finished electronic goods.</p>
+                            </div>
+                        </article>
+                        <article class="portfolio-card">
+                            <div class="portfolio-media" aria-hidden="true">
+                                <img src="./assets/portfolio-raw-materials.webp" alt="" width="900" height="600" loading="lazy" decoding="async">
+                            </div>
+                            <div class="portfolio-copy">
+                                <button type="button" class="portfolio-preview mb-4 grid size-11 cursor-pointer place-items-center rounded-md bg-yellow-100 text-ink aria-pressed:bg-yellow-300 disabled:cursor-default" aria-labelledby="portfolio-photo-label product-raw-materials" aria-pressed="false" disabled>
+                                    <svg class="size-6" aria-hidden="true"><use href="#icon-layers"></use></svg>
+                                </button>
+                                <h3 id="product-raw-materials" class="text-lg leading-tight font-bold">Raw Materials</h3>
+                                <p class="mt-2 text-sm leading-relaxed">Metals, resins and other inputs for manufacturing.</p>
+                            </div>
+                        </article>
+                        <article class="portfolio-card">
+                            <div class="portfolio-media" aria-hidden="true">
+                                <img src="./assets/portfolio-consumer-goods.webp" alt="" width="900" height="600" loading="lazy" decoding="async">
+                            </div>
+                            <div class="portfolio-copy">
+                                <button type="button" class="portfolio-preview mb-4 grid size-11 cursor-pointer place-items-center rounded-md bg-yellow-100 text-ink aria-pressed:bg-yellow-300 disabled:cursor-default" aria-labelledby="portfolio-photo-label product-consumer-goods" aria-pressed="false" disabled>
+                                    <svg class="size-6" aria-hidden="true"><use href="#icon-shopping"></use></svg>
+                                </button>
+                                <h3 id="product-consumer-goods" class="text-lg leading-tight font-bold">Consumer Goods</h3>
+                                <p class="mt-2 text-sm leading-relaxed">Household products, personal care items and everyday retail goods.</p>
+                            </div>
+                        </article>
+                        <article class="portfolio-card">
+                            <div class="portfolio-media" aria-hidden="true">
+                                <img src="./assets/portfolio-business-products.webp" alt="" width="900" height="600" loading="lazy" decoding="async">
+                            </div>
+                            <div class="portfolio-copy">
+                                <button type="button" class="portfolio-preview mb-4 grid size-11 cursor-pointer place-items-center rounded-md bg-yellow-100 text-ink aria-pressed:bg-yellow-300 disabled:cursor-default" aria-labelledby="portfolio-photo-label product-business-products" aria-pressed="false" disabled>
+                                    <svg class="size-6" aria-hidden="true"><use href="#icon-box"></use></svg>
+                                </button>
+                                <h3 id="product-business-products" class="text-lg leading-tight font-bold">Additional Business Product Categories</h3>
+                                <p class="mt-2 text-sm leading-relaxed">Discuss sourcing needs for packaging, commercial supplies and other goods outside the categories above.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <span id="portfolio-photo-label" class="sr-only">Photo preview for</span>
+                </section>
+            </div>
+
+            <!-- Procurement solutions -->
+            <div id="procurement" class="scroll-mt-19 bg-white">
+                <section class="site-width py-14 lg:py-19" aria-labelledby="procurement-title">
+                    <div class="mb-8 max-w-2xl">
+                        <h2 id="procurement-title" class="text-3xl font-bold tracking-tight sm:text-4xl">
+                            Procurement Solutions
+                        </h2>
+                        <p class="mt-4 max-w-xl text-base leading-relaxed text-slate-600">From finding suppliers to coordinating bulk purchases, explore the steps involved in sourcing goods across markets.</p>
+                    </div>
+                    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+                        <article class="rounded-lg border border-slate-200 bg-white p-5 transition-colors hover:border-gold sm:p-6">
+                            <svg class="mb-4 size-6 text-ink" aria-hidden="true"><use href="#icon-globe"></use></svg>
+                            <h3 class="text-base leading-tight font-bold">Global Supplier Sourcing</h3>
+                            <p class="mt-2 text-sm leading-relaxed text-slate-600">Search for suppliers in relevant markets based on product specifications, destination and required volumes.</p>
+                        </article>
+                        <article class="rounded-lg border border-slate-200 bg-white p-5 transition-colors hover:border-gold sm:p-6">
+                            <svg class="mb-4 size-6 text-ink" aria-hidden="true"><use href="#icon-shopping"></use></svg>
+                            <h3 class="text-base leading-tight font-bold">Product Procurement</h3>
+                            <p class="mt-2 text-sm leading-relaxed text-slate-600">Translate product requirements into a sourcing brief covering specifications, quantities and delivery expectations.</p>
+                        </article>
+                        <article class="rounded-lg border border-slate-200 bg-white p-5 transition-colors hover:border-gold sm:p-6">
+                            <svg class="mb-4 size-6 text-ink" aria-hidden="true"><use href="#icon-search"></use></svg>
+                            <h3 class="text-base leading-tight font-bold">Supplier Identification</h3>
+                            <p class="mt-2 text-sm leading-relaxed text-slate-600">Build a shortlist by comparing product fit, order capacity and the information each supplier can provide.</p>
+                        </article>
+                        <article class="rounded-lg border border-slate-200 bg-white p-5 transition-colors hover:border-gold sm:p-6">
+                            <svg class="mb-4 size-6 text-ink" aria-hidden="true"><use href="#icon-message"></use></svg>
+                            <h3 class="text-base leading-tight font-bold">Price Negotiation Support</h3>
+                            <p class="mt-2 text-sm leading-relaxed text-slate-600">Compare quotations, minimum order quantities and payment terms before agreeing on a purchase.</p>
+                        </article>
+                        <article class="rounded-lg border border-slate-200 bg-white p-5 transition-colors hover:border-gold sm:p-6">
+                            <svg class="mb-4 size-6 text-ink" aria-hidden="true"><use href="#icon-file"></use></svg>
+                            <h3 class="text-base leading-tight font-bold">Purchase Coordination</h3>
+                            <p class="mt-2 text-sm leading-relaxed text-slate-600">Confirm purchase details and keep track of samples, order documents and delivery milestones.</p>
+                        </article>
+                        <article class="rounded-lg border border-slate-200 bg-white p-5 transition-colors hover:border-gold sm:p-6">
+                            <svg class="mb-4 size-6 text-ink" aria-hidden="true"><use href="#icon-box"></use></svg>
+                            <h3 class="text-base leading-tight font-bold">Bulk Order Procurement</h3>
+                            <p class="mt-2 text-sm leading-relaxed text-slate-600">Plan larger orders around production capacity, lead times, packing requirements and shipment schedules.</p>
+                        </article>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Why choose us -->
+            <div id="procurement-network" class="scroll-mt-19 border-t border-slate-200 bg-white">
+                <section class="site-width py-14 lg:py-19" aria-labelledby="procurement-network-title">
+                    <div class="grid items-stretch gap-8 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:gap-12">
+                        <div>
+                            <div class="mb-8 max-w-3xl">
+                                <h2 id="procurement-network-title" class="text-3xl font-bold tracking-tight sm:text-4xl">
+                                    Why Choose Us
+                                </h2>
+                                <p class="mt-4 text-base leading-relaxed text-slate-600">Make purchasing decisions with a clear view of supplier information, commercial terms and order progress.</p>
+                            </div>
+                            <ul class="grid gap-4 sm:grid-cols-2">
+                                <li class="network-benefit rounded-lg bg-white p-4 sm:p-5">
+                                    <div class="mb-4 grid size-10 place-items-center rounded-md bg-yellow-100 text-ink"><svg class="size-5" aria-hidden="true"><use href="#icon-file"></use></svg></div>
+                                    <div>
+                                        <h3 class="text-base leading-tight font-bold">Verified Supplier Information</h3>
+                                        <p class="mt-1.5 text-sm leading-relaxed text-slate-600">Check business registration, contact details and supporting documents before shortlisting.</p>
+                                    </div>
+                                </li>
+                                <li class="network-benefit rounded-lg bg-white p-4 sm:p-5">
+                                    <div class="mb-4 grid size-10 place-items-center rounded-md bg-yellow-100 text-ink"><svg class="size-5" aria-hidden="true"><use href="#icon-search"></use></svg></div>
+                                    <div>
+                                        <h3 class="text-base leading-tight font-bold">Competitive Sourcing Opportunities</h3>
+                                        <p class="mt-1.5 text-sm leading-relaxed text-slate-600">Compare available quotes, lead times and order terms across suitable suppliers.</p>
+                                    </div>
+                                </li>
+                                <li class="network-benefit rounded-lg bg-white p-4 sm:p-5">
+                                    <div class="mb-4 grid size-10 place-items-center rounded-md bg-yellow-100 text-ink"><svg class="size-5" aria-hidden="true"><use href="#icon-layers"></use></svg></div>
+                                    <div>
+                                        <h3 class="text-base leading-tight font-bold">Multiple Product Categories</h3>
+                                        <p class="mt-1.5 text-sm leading-relaxed text-slate-600">Review sourcing options across agriculture, machinery, textiles, electronics and other goods.</p>
+                                    </div>
+                                </li>
+                                <li class="network-benefit rounded-lg bg-white p-4 sm:p-5">
+                                    <div class="mb-4 grid size-10 place-items-center rounded-md bg-yellow-100 text-ink"><svg class="size-5" aria-hidden="true"><use href="#icon-message"></use></svg></div>
+                                    <div>
+                                        <h3 class="text-base leading-tight font-bold">Professional Supplier Coordination</h3>
+                                        <p class="mt-1.5 text-sm leading-relaxed text-slate-600">Clarify specifications, order details and delivery milestones with suppliers as decisions are made.</p>
+                                    </div>
+                                </li>
+                                <li class="network-benefit rounded-lg bg-white p-4 sm:p-5">
+                                    <div class="mb-4 grid size-10 place-items-center rounded-md bg-yellow-100 text-ink"><svg class="size-5" aria-hidden="true"><use href="#icon-globe"></use></svg></div>
+                                    <div>
+                                        <h3 class="text-base leading-tight font-bold">Transparent Procurement Communication</h3>
+                                        <p class="mt-1.5 text-sm leading-relaxed text-slate-600">Keep requirements, quote comparisons and order updates visible from enquiry through purchase.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="relative aspect-[5/4] max-h-100 overflow-hidden rounded-lg bg-slate-100 lg:aspect-auto lg:min-h-115 lg:max-h-none lg:order-first">
+                            <img class="absolute inset-0 h-full w-full object-cover" src="./assets/why-choose-procurement.webp" alt="Procurement colleagues reviewing a product sample and its specifications" width="960" height="1200" loading="lazy" decoding="async">
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Documentation and compliance -->
+            <div id="documentation" class="scroll-mt-19 border-y border-slate-200 bg-slate-50">
+                <section class="site-width py-14 lg:py-19" aria-labelledby="documentation-title">
+                    <div class="mb-8 grid items-center gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.85fr)] lg:gap-12">
+                        <div>
+                            <h2 id="documentation-title" class="text-3xl font-bold tracking-tight sm:text-4xl">
+                                Documentation &amp; Compliance
+                            </h2>
+                            <p class="mt-4 max-w-xl text-base leading-relaxed text-slate-600">Prepare shipment paperwork early and keep the commercial, packing and transport records consistent from booking through delivery.</p>
+                        </div>
+                        <div class="group overflow-hidden rounded-lg bg-slate-100">
+                            <img class="aspect-[2/1] w-full object-cover motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-105" src="./assets/trade-documentation.webp" alt="Logistics staff reviewing shipment paperwork at a desk overlooking a container terminal" width="1080" height="720" loading="lazy" decoding="async">
+                        </div>
+                    </div>
+                    <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+                        <li class="rounded-lg border border-slate-200 bg-white p-5 transition-colors hover:border-gold motion-safe:transition motion-safe:hover:-translate-y-0.5">
+                            <div class="mb-4 grid size-10 place-items-center rounded-md bg-yellow-100 text-ink"><svg class="size-5" aria-hidden="true"><use href="#icon-file"></use></svg></div>
+                            <h3 class="text-base leading-tight font-bold">Commercial Invoice</h3>
+                            <p class="mt-2 text-sm leading-relaxed text-slate-600">Record the seller and buyer, goods, quantities, pricing and agreed sales terms in the transaction paperwork.</p>
+                        </li>
+                        <li class="rounded-lg border border-slate-200 bg-white p-5 transition-colors hover:border-gold motion-safe:transition motion-safe:hover:-translate-y-0.5">
+                            <div class="mb-4 grid size-10 place-items-center rounded-md bg-yellow-100 text-ink"><svg class="size-5" aria-hidden="true"><use href="#icon-box"></use></svg></div>
+                            <h3 class="text-base leading-tight font-bold">Packing List</h3>
+                            <p class="mt-2 text-sm leading-relaxed text-slate-600">List package counts, contents, dimensions and weights so the shipment can be checked against its records.</p>
+                        </li>
+                        <li class="rounded-lg border border-slate-200 bg-white p-5 transition-colors hover:border-gold motion-safe:transition motion-safe:hover:-translate-y-0.5">
+                            <div class="mb-4 grid size-10 place-items-center rounded-md bg-yellow-100 text-ink"><svg class="size-5" aria-hidden="true"><use href="#icon-globe"></use></svg></div>
+                            <h3 class="text-base leading-tight font-bold">Certificate of Origin</h3>
+                            <p class="mt-2 text-sm leading-relaxed text-slate-600">Check what evidence of origin is needed and coordinate with the parties responsible for supplying it.</p>
+                        </li>
+                        <li class="rounded-lg border border-slate-200 bg-white p-5 transition-colors hover:border-gold motion-safe:transition motion-safe:hover:-translate-y-0.5">
+                            <div class="mb-4 grid size-10 place-items-center rounded-md bg-yellow-100 text-ink"><svg class="size-5" aria-hidden="true"><use href="#icon-ship"></use></svg></div>
+                            <h3 class="text-base leading-tight font-bold">Bill of Lading / Air Waybill</h3>
+                            <p class="mt-2 text-sm leading-relaxed text-slate-600">Check consignee, routing and cargo details against the relevant ocean or air transport document.</p>
+                        </li>
+                        <li class="rounded-lg border border-slate-200 bg-white p-5 transition-colors hover:border-gold motion-safe:transition motion-safe:hover:-translate-y-0.5">
+                            <div class="mb-4 grid size-10 place-items-center rounded-md bg-yellow-100 text-ink"><svg class="size-5" aria-hidden="true"><use href="#icon-layers"></use></svg></div>
+                            <h3 class="text-base leading-tight font-bold">Export and Import Documentation</h3>
+                            <p class="mt-2 text-sm leading-relaxed text-slate-600">Organise the documents needed at origin and destination and track who supplies each item.</p>
+                        </li>
+                        <li class="rounded-lg border border-slate-200 bg-white p-5 transition-colors hover:border-gold motion-safe:transition motion-safe:hover:-translate-y-0.5">
+                            <div class="mb-4 grid size-10 place-items-center rounded-md bg-yellow-100 text-ink"><svg class="size-5" aria-hidden="true"><use href="#icon-search"></use></svg></div>
+                            <h3 class="text-base leading-tight font-bold">Applicable Trade Documentation Guidance</h3>
+                            <p class="mt-2 text-sm leading-relaxed text-slate-600">Build a shipment-specific checklist based on the product, route and requirements confirmed by the relevant parties.</p>
+                        </li>
+                    </ul>
+                </section>
+            </div>
+
+            <!-- Customs and trade compliance -->
+            <div id="customs-compliance" class="scroll-mt-19 bg-white">
+                <section class="site-width py-14 lg:py-19" aria-labelledby="customs-compliance-title">
+                    <div class="mb-8 max-w-3xl">
+                        <h2 id="customs-compliance-title" class="text-3xl font-bold tracking-tight sm:text-4xl">
+                            Customs &amp; Trade Compliance
+                        </h2>
+                        <p class="mt-4 max-w-xl text-base leading-relaxed text-slate-600">Coordinate with the relevant parties on clearance, classification and documentation questions for each shipment.</p>
+                    </div>
+                    <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+                        <li class="rounded-lg border border-slate-200 bg-white p-5 transition-colors hover:border-gold">
+                            <div class="mb-4 grid size-10 place-items-center rounded-md bg-yellow-100 text-ink"><svg class="size-5" aria-hidden="true"><use href="#icon-globe"></use></svg></div>
+                            <h3 class="text-base leading-tight font-bold">Customs Clearance Coordination</h3>
+                            <p class="mt-2 text-sm leading-relaxed text-slate-600">Coordinate documents, cargo details and responses with the importer, exporter and appointed customs broker.</p>
+                        </li>
+                        <li class="rounded-lg border border-slate-200 bg-white p-5 transition-colors hover:border-gold">
+                            <div class="mb-4 grid size-10 place-items-center rounded-md bg-yellow-100 text-ink"><svg class="size-5" aria-hidden="true"><use href="#icon-file"></use></svg></div>
+                            <h3 class="text-base leading-tight font-bold">Import / Export Regulations</h3>
+                            <p class="mt-2 text-sm leading-relaxed text-slate-600">Identify questions about permits, restrictions and declarations for the product and destination.</p>
+                        </li>
+                        <li class="rounded-lg border border-slate-200 bg-white p-5 transition-colors hover:border-gold">
+                            <div class="mb-4 grid size-10 place-items-center rounded-md bg-yellow-100 text-ink"><svg class="size-5" aria-hidden="true"><use href="#icon-search"></use></svg></div>
+                            <h3 class="text-base leading-tight font-bold">HS Code Classification Support</h3>
+                            <p class="mt-2 text-sm leading-relaxed text-slate-600">Gather product descriptions, materials and intended use to support review of the proposed code with a customs specialist.</p>
+                        </li>
+                        <li class="rounded-lg border border-slate-200 bg-white p-5 transition-colors hover:border-gold">
+                            <div class="mb-4 grid size-10 place-items-center rounded-md bg-yellow-100 text-ink"><svg class="size-5" aria-hidden="true"><use href="#icon-shopping"></use></svg></div>
+                            <h3 class="text-base leading-tight font-bold">Duties and Tax Information</h3>
+                            <p class="mt-2 text-sm leading-relaxed text-slate-600">Collect the origin, declared value and tariff references needed to discuss estimated duties and taxes with the broker.</p>
+                        </li>
+                        <li class="rounded-lg border border-slate-200 bg-white p-5 transition-colors hover:border-gold">
+                            <div class="mb-4 grid size-10 place-items-center rounded-md bg-yellow-100 text-ink"><svg class="size-5" aria-hidden="true"><use href="#icon-layers"></use></svg></div>
+                            <h3 class="text-base leading-tight font-bold">Trade Compliance Documentation</h3>
+                            <p class="mt-2 text-sm leading-relaxed text-slate-600">Organise declarations, supporting documents and correspondence for shipment review and later reference.</p>
+                        </li>
+                    </ul>
+                </section>
+            </div>
+
+            <!-- Quality assurance -->
+            <div id="quality-assurance" class="scroll-mt-19 border-y border-slate-200 bg-slate-50">
+                <section class="site-width py-14 lg:py-19" aria-labelledby="quality-assurance-title">
+                    <div class="mb-8 grid items-center gap-6 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1fr)] lg:gap-12">
+                        <div class="lg:order-2">
+                            <h2 id="quality-assurance-title" class="text-3xl font-bold tracking-tight sm:text-4xl">
+                                Quality Assurance
+                            </h2>
+                            <p class="mt-4 max-w-xl text-base leading-relaxed text-slate-600">Use the buyer’s agreed specifications to guide product checks, packaging reviews and inspection records before dispatch.</p>
+                        </div>
+                        <div class="group overflow-hidden rounded-lg bg-slate-100">
+                            <img class="aspect-[2/1] w-full object-cover motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-105" src="./assets/quality-inspection.webp" alt="Inspector measuring a machined component with a digital caliper beside a shipping carton" width="1080" height="720" loading="lazy" decoding="async">
+                        </div>
+                    </div>
+                    <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+                        <li class="rounded-lg border border-slate-200 bg-white p-5 transition-colors hover:border-gold">
+                            <div class="mb-4 grid size-10 place-items-center rounded-md bg-yellow-100 text-ink"><svg class="size-5" aria-hidden="true"><use href="#icon-search"></use></svg></div>
+                            <h3 class="text-base leading-tight font-bold">Product Quality Inspection</h3>
+                            <p class="mt-2 text-sm leading-relaxed text-slate-600">Check samples or finished goods against the buyer’s agreed acceptance criteria.</p>
+                        </li>
+                        <li class="rounded-lg border border-slate-200 bg-white p-5 transition-colors hover:border-gold">
+                            <div class="mb-4 grid size-10 place-items-center rounded-md bg-yellow-100 text-ink"><svg class="size-5" aria-hidden="true"><use href="#icon-file"></use></svg></div>
+                            <h3 class="text-base leading-tight font-bold">Supplier Quality Verification</h3>
+                            <p class="mt-2 text-sm leading-relaxed text-slate-600">Review the supplier’s inspection records, sample results and applicable quality procedures.</p>
+                        </li>
+                        <li class="rounded-lg border border-slate-200 bg-white p-5 transition-colors hover:border-gold">
+                            <div class="mb-4 grid size-10 place-items-center rounded-md bg-yellow-100 text-ink"><svg class="size-5" aria-hidden="true"><use href="#icon-settings"></use></svg></div>
+                            <h3 class="text-base leading-tight font-bold">Product Specification Checks</h3>
+                            <p class="mt-2 text-sm leading-relaxed text-slate-600">Compare dimensions, materials, finishes and other agreed requirements with the goods being prepared.</p>
+                        </li>
+                        <li class="rounded-lg border border-slate-200 bg-white p-5 transition-colors hover:border-gold">
+                            <div class="mb-4 grid size-10 place-items-center rounded-md bg-yellow-100 text-ink"><svg class="size-5" aria-hidden="true"><use href="#icon-box"></use></svg></div>
+                            <h3 class="text-base leading-tight font-bold">Packaging Standards</h3>
+                            <p class="mt-2 text-sm leading-relaxed text-slate-600">Check packaging, protective materials and labels against the agreed shipping and handling requirements.</p>
+                        </li>
+                        <li class="rounded-lg border border-slate-200 bg-white p-5 transition-colors hover:border-gold">
+                            <div class="mb-4 grid size-10 place-items-center rounded-md bg-yellow-100 text-ink"><svg class="size-5" aria-hidden="true"><use href="#icon-truck"></use></svg></div>
+                            <h3 class="text-base leading-tight font-bold">Pre-shipment Inspection Coordination</h3>
+                            <p class="mt-2 text-sm leading-relaxed text-slate-600">Align inspection timing, scope and reporting with the supplier and the appointed inspection party.</p>
+                        </li>
+                        <li class="rounded-lg border border-slate-200 bg-white p-5 transition-colors hover:border-gold">
+                            <div class="mb-4 grid size-10 place-items-center rounded-md bg-yellow-100 text-ink"><svg class="size-5" aria-hidden="true"><use href="#icon-layers"></use></svg></div>
+                            <h3 class="text-base leading-tight font-bold">Quality Documentation</h3>
+                            <p class="mt-2 text-sm leading-relaxed text-slate-600">Collect the inspection findings, photographs and follow-up records linked to the order.</p>
+                        </li>
+                    </ul>
+                </section>
+            </div>
+
+            <!-- End-to-end logistics and supply chain operations -->
+            <div id="supply-chain" class="scroll-mt-19 border-b border-yellow-200 bg-yellow-50">
+                <section class="site-width py-14 lg:py-19" aria-labelledby="supply-chain-title">
+                    <div class="mb-8 max-w-3xl">
+                        <h2 id="supply-chain-title" class="text-3xl font-bold tracking-tight sm:text-4xl">
+                            End-to-End Logistics Supply Chain Operations
+                        </h2>
+                        <p class="mt-4 max-w-xl text-base leading-relaxed text-slate-600">Follow the operational handoffs from sourcing a product to confirming that it reached its final destination.</p>
+                    </div>
+                    <ol class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3" role="list">
+                        <li class="flex items-start gap-4 rounded-lg border border-yellow-200 bg-white p-4 sm:p-5">
+                            <img class="aspect-square w-20 shrink-0 rounded-md bg-slate-100 object-cover xl:w-24" src="./assets/why-choose-procurement.webp" alt="" width="960" height="1200" loading="lazy" decoding="async">
+                            <div class="min-w-0">
+                                <span class="mb-2 inline-flex rounded-full bg-yellow-100 px-2 py-0.5 text-xs font-bold tabular-nums" aria-hidden="true">01</span>
+                                <h3 class="text-base leading-tight font-bold">Product Sourcing</h3>
+                                <p class="mt-1.5 text-sm leading-relaxed text-slate-600">Define the goods, volumes and markets to search.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4 rounded-lg border border-yellow-200 bg-white p-4 sm:p-5">
+                            <img class="aspect-square w-20 shrink-0 rounded-md bg-slate-100 object-cover xl:w-24" src="./assets/operations-supplier-coordination.webp" alt="" width="512" height="512" loading="lazy" decoding="async">
+                            <div class="min-w-0">
+                                <span class="mb-2 inline-flex rounded-full bg-yellow-100 px-2 py-0.5 text-xs font-bold tabular-nums" aria-hidden="true">02</span>
+                                <h3 class="text-base leading-tight font-bold">Supplier Coordination</h3>
+                                <p class="mt-1.5 text-sm leading-relaxed text-slate-600">Confirm availability, specifications and production timing.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4 rounded-lg border border-yellow-200 bg-white p-4 sm:p-5">
+                            <img class="aspect-square w-20 shrink-0 rounded-md bg-slate-100 object-cover xl:w-24" src="./assets/operations-purchase-management.webp" alt="" width="512" height="512" loading="lazy" decoding="async">
+                            <div class="min-w-0">
+                                <span class="mb-2 inline-flex rounded-full bg-yellow-100 px-2 py-0.5 text-xs font-bold tabular-nums" aria-hidden="true">03</span>
+                                <h3 class="text-base leading-tight font-bold">Purchase Management</h3>
+                                <p class="mt-1.5 text-sm leading-relaxed text-slate-600">Track purchase terms, order confirmations and milestones.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4 rounded-lg border border-yellow-200 bg-white p-4 sm:p-5">
+                            <img class="aspect-square w-20 shrink-0 rounded-md bg-slate-100 object-cover xl:w-24" src="./assets/trade-documentation.webp" alt="" width="1080" height="720" loading="lazy" decoding="async">
+                            <div class="min-w-0">
+                                <span class="mb-2 inline-flex rounded-full bg-yellow-100 px-2 py-0.5 text-xs font-bold tabular-nums" aria-hidden="true">04</span>
+                                <h3 class="text-base leading-tight font-bold">Export Documentation</h3>
+                                <p class="mt-1.5 text-sm leading-relaxed text-slate-600">Prepare the paperwork needed for the export handoff.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4 rounded-lg border border-yellow-200 bg-white p-4 sm:p-5">
+                            <img class="aspect-square w-20 shrink-0 rounded-md bg-slate-100 object-cover xl:w-24" src="./assets/operations-customs-coordination.webp" alt="" width="512" height="512" loading="lazy" decoding="async">
+                            <div class="min-w-0">
+                                <span class="mb-2 inline-flex rounded-full bg-yellow-100 px-2 py-0.5 text-xs font-bold tabular-nums" aria-hidden="true">05</span>
+                                <h3 class="text-base leading-tight font-bold">Customs Coordination</h3>
+                                <p class="mt-1.5 text-sm leading-relaxed text-slate-600">Share cargo and shipment details with the appointed broker.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4 rounded-lg border border-yellow-200 bg-white p-4 sm:p-5">
+                            <img class="aspect-square w-20 shrink-0 rounded-md bg-slate-100 object-cover xl:w-24" src="./assets/hero-sea.webp" alt="" width="1536" height="1024" loading="lazy" decoding="async">
+                            <div class="min-w-0">
+                                <span class="mb-2 inline-flex rounded-full bg-yellow-100 px-2 py-0.5 text-xs font-bold tabular-nums" aria-hidden="true">06</span>
+                                <h3 class="text-base leading-tight font-bold">International Shipping</h3>
+                                <p class="mt-1.5 text-sm leading-relaxed text-slate-600">Coordinate the selected freight mode and transport handoffs.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4 rounded-lg border border-yellow-200 bg-white p-4 sm:p-5">
+                            <img class="aspect-square w-20 shrink-0 rounded-md bg-slate-100 object-cover xl:w-24" src="./assets/warehouse-distribution.webp" alt="" width="960" height="1200" loading="lazy" decoding="async">
+                            <div class="min-w-0">
+                                <span class="mb-2 inline-flex rounded-full bg-yellow-100 px-2 py-0.5 text-xs font-bold tabular-nums" aria-hidden="true">07</span>
+                                <h3 class="text-base leading-tight font-bold">Warehousing</h3>
+                                <p class="mt-1.5 text-sm leading-relaxed text-slate-600">Arrange storage, consolidation or dispatch to match the delivery plan.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4 rounded-lg border border-yellow-200 bg-white p-4 sm:p-5">
+                            <img class="aspect-square w-20 shrink-0 rounded-md bg-slate-100 object-cover xl:w-24" src="./assets/services-doorstep-delivery.webp" alt="" width="960" height="1200" loading="lazy" decoding="async">
+                            <div class="min-w-0">
+                                <span class="mb-2 inline-flex rounded-full bg-yellow-100 px-2 py-0.5 text-xs font-bold tabular-nums" aria-hidden="true">08</span>
+                                <h3 class="text-base leading-tight font-bold">Final Delivery Coordination</h3>
+                                <p class="mt-1.5 text-sm leading-relaxed text-slate-600">Confirm the delivery location, consignee and receipt of the shipment.</p>
+                            </div>
+                        </li>
+                    </ol>
+                </section>
+            </div>
+
+            <!-- How Neon Global Trade works -->
+            <div id="how-it-works" class="scroll-mt-19 bg-white">
+                <section class="site-width grid gap-10 py-14 lg:grid-cols-[minmax(0,4fr)_minmax(0,6fr)] lg:gap-16 lg:py-19" aria-labelledby="workflow-title">
+                    <div class="max-w-lg">
+                        <h2 id="workflow-title" class="text-3xl font-bold tracking-tight sm:text-4xl">
+                            How Neon Global Trade Works
+                        </h2>
+                        <p class="mt-4 max-w-xl text-base leading-relaxed text-slate-600">Follow a trade enquiry from the first conversation through quotation, shipment and delivery.</p>
+                        <a href="#shipment-enquiry" class="action mt-6 bg-yellow-300 text-ink hover:bg-yellow-200">Prepare a shipment enquiry <svg class="size-4" aria-hidden="true"><use href="#icon-arrow"></use></svg></a>
+                    </div>
+                    <ol class="trade-timeline" role="list">
+                        <li class="trade-timeline-step">
+                            <span class="trade-timeline-number" aria-hidden="true">1</span>
+                            <div>
+                                <h3 class="text-lg leading-tight font-bold">Submit Business Enquiry</h3>
+                                <p class="mt-2 text-sm leading-relaxed text-slate-600">Describe what you want to source, buy, sell or ship and share the origin and destination if known.</p>
+                            </div>
+                        </li>
+                        <li class="trade-timeline-step">
+                            <span class="trade-timeline-number" aria-hidden="true">2</span>
+                            <div>
+                                <h3 class="text-lg leading-tight font-bold">Share Product Requirements</h3>
+                                <p class="mt-2 text-sm leading-relaxed text-slate-600">Provide specifications, quantities, packaging needs and the target delivery date.</p>
+                            </div>
+                        </li>
+                        <li class="trade-timeline-step">
+                            <span class="trade-timeline-number" aria-hidden="true">3</span>
+                            <div>
+                                <h3 class="text-lg leading-tight font-bold">Supplier / Buyer Coordination</h3>
+                                <p class="mt-2 text-sm leading-relaxed text-slate-600">Share requirements with the relevant parties and confirm availability, lead times and open questions.</p>
+                            </div>
+                        </li>
+                        <li class="trade-timeline-step">
+                            <span class="trade-timeline-number" aria-hidden="true">4</span>
+                            <div>
+                                <h3 class="text-lg leading-tight font-bold">Quotation &amp; Confirmation</h3>
+                                <p class="mt-2 text-sm leading-relaxed text-slate-600">Review the quotation, order scope and commercial terms before confirming the purchase or shipment.</p>
+                            </div>
+                        </li>
+                        <li class="trade-timeline-step">
+                            <span class="trade-timeline-number" aria-hidden="true">5</span>
+                            <div>
+                                <h3 class="text-lg leading-tight font-bold">Documentation &amp; Shipment</h3>
+                                <p class="mt-2 text-sm leading-relaxed text-slate-600">Prepare the shipment paperwork and coordinate handoffs with the carrier and customs parties.</p>
+                            </div>
+                        </li>
+                        <li class="trade-timeline-step">
+                            <span class="trade-timeline-number" aria-hidden="true">6</span>
+                            <div>
+                                <h3 class="text-lg leading-tight font-bold">Delivery &amp; Business Follow-up</h3>
+                                <p class="mt-2 text-sm leading-relaxed text-slate-600">Confirm receipt, review any outstanding items and record requirements for future orders.</p>
+                            </div>
+                        </li>
+                    </ol>
+                </section>
+            </div>
+
+            <!-- Warehousing and distribution -->
+            <div id="warehousing" class="scroll-mt-19 border-t border-slate-200 bg-white">
+                <section class="site-width grid items-stretch gap-8 py-14 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-12 lg:py-19" aria-labelledby="warehousing-title">
+                    <div>
+                        <div class="mb-8 max-w-2xl">
+                            <h2 id="warehousing-title" class="text-3xl font-bold tracking-tight sm:text-4xl">Warehousing &amp; Distribution</h2>
+                            <p class="mt-4 max-w-xl text-base leading-relaxed text-slate-600">Plan what happens between inbound freight and outbound delivery, from receiving and storing cargo to coordinating dispatch.</p>
+                        </div>
+                        <ul class="grid gap-4 sm:grid-cols-2">
+                            <li class="rounded-lg border border-slate-200 bg-white p-5 transition-colors hover:border-gold">
+                                <div class="mb-4 grid size-10 place-items-center rounded-md bg-yellow-100"><svg class="size-5" aria-hidden="true"><use href="#icon-warehouse"></use></svg></div>
+                                <h3 class="text-base leading-tight font-bold">Warehouse Coordination</h3>
+                                <p class="mt-2 text-sm leading-relaxed text-slate-600">Plan warehouse handoffs around arrival windows, receiving capacity and dispatch schedules.</p>
+                            </li>
+                            <li class="rounded-lg border border-slate-200 bg-white p-5 transition-colors hover:border-gold">
+                                <div class="mb-4 grid size-10 place-items-center rounded-md bg-yellow-100"><svg class="size-5" aria-hidden="true"><use href="#icon-layers"></use></svg></div>
+                                <h3 class="text-base leading-tight font-bold">Inventory Handling</h3>
+                                <p class="mt-2 text-sm leading-relaxed text-slate-600">Check incoming quantities, organise inventory records and prepare goods for dispatch.</p>
+                            </li>
+                            <li class="rounded-lg border border-slate-200 bg-white p-5 transition-colors hover:border-gold">
+                                <div class="mb-4 grid size-10 place-items-center rounded-md bg-yellow-100"><svg class="size-5" aria-hidden="true"><use href="#icon-box"></use></svg></div>
+                                <h3 class="text-base leading-tight font-bold">Cargo Storage</h3>
+                                <p class="mt-2 text-sm leading-relaxed text-slate-600">Match storage arrangements to cargo size, handling needs and the onward delivery plan.</p>
+                            </li>
+                            <li class="rounded-lg border border-slate-200 bg-white p-5 transition-colors hover:border-gold">
+                                <div class="mb-4 grid size-10 place-items-center rounded-md bg-yellow-100"><svg class="size-5" aria-hidden="true"><use href="#icon-truck"></use></svg></div>
+                                <h3 class="text-base leading-tight font-bold">Distribution Management</h3>
+                                <p class="mt-2 text-sm leading-relaxed text-slate-600">Coordinate pick-up, consolidation and onward movement to delivery locations.</p>
+                            </li>
+                            <li class="rounded-lg border border-slate-200 bg-white p-5 transition-colors hover:border-gold">
+                                <div class="mb-4 grid size-10 place-items-center rounded-md bg-yellow-100"><svg class="size-5" aria-hidden="true"><use href="#icon-search"></use></svg></div>
+                                <h3 class="text-base leading-tight font-bold">Shipment Tracking Coordination</h3>
+                                <p class="mt-2 text-sm leading-relaxed text-slate-600">Gather carrier and warehouse updates so shipment milestones can be shared with the relevant parties.</p>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="relative aspect-[5/4] max-h-100 overflow-hidden rounded-lg bg-slate-100 lg:aspect-auto lg:min-h-115 lg:max-h-none">
+                        <img class="absolute inset-0 h-full w-full object-cover" src="./assets/warehouse-distribution.webp" alt="A forklift moving a pallet in an aisle lined with warehouse storage racks" width="960" height="1200" loading="lazy" decoding="async">
+                    </div>
+                </section>
+            </div>
+
+            <!-- Global buyers and suppliers -->
+            <div id="global-network" class="scroll-mt-19 border-y border-slate-200 bg-slate-50">
+                <section class="site-width py-14 lg:py-19" aria-labelledby="global-network-title">
+                    <div class="mb-8 max-w-2xl">
+                        <h2 id="global-network-title" class="text-3xl font-bold tracking-tight sm:text-4xl">Global Buyers &amp; Suppliers</h2>
+                        <p class="mt-4 max-w-xl text-base leading-relaxed text-slate-600">A starting point for buyers, suppliers and distribution partners looking to discuss cross-border trade.</p>
+                    </div>
+                    <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+                        <li class="flex flex-col rounded-lg border border-slate-200 bg-white p-5 hover:bg-linear-to-br hover:from-white hover:to-yellow-100 focus-within:bg-linear-to-br focus-within:from-white focus-within:to-yellow-100">
+                            <div class="mb-4 grid size-10 place-items-center rounded-md bg-yellow-100"><svg class="size-5" aria-hidden="true"><use href="#icon-globe"></use></svg></div>
+                            <h3 class="text-base leading-tight font-bold">International Buyer Network</h3>
+                            <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600">Share purchasing requirements, destination markets and order volumes to identify relevant trading opportunities.</p>
+                        </li>
+                        <li class="flex flex-col rounded-lg border border-slate-200 bg-white p-5 hover:bg-linear-to-br hover:from-white hover:to-yellow-100 focus-within:bg-linear-to-br focus-within:from-white focus-within:to-yellow-100">
+                            <div class="mb-4 grid size-10 place-items-center rounded-md bg-yellow-100"><svg class="size-5" aria-hidden="true"><use href="#icon-layers"></use></svg></div>
+                            <h3 class="text-base leading-tight font-bold">Global Supplier Network</h3>
+                            <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600">Outline your products, production capacity and export readiness for a supplier discussion.</p>
+                        </li>
+                        <li class="flex flex-col rounded-lg border border-slate-200 bg-white p-5 hover:bg-linear-to-br hover:from-white hover:to-yellow-100 focus-within:bg-linear-to-br focus-within:from-white focus-within:to-yellow-100">
+                            <div class="mb-4 grid size-10 place-items-center rounded-md bg-yellow-100"><svg class="size-5" aria-hidden="true"><use href="#icon-message"></use></svg></div>
+                            <h3 class="text-base leading-tight font-bold">Business Partnership Opportunities</h3>
+                            <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600">Explore collaboration on sourcing, distribution or import and export projects.</p>
+                        </li>
+                        <li class="flex flex-col rounded-lg border border-slate-200 bg-white p-5 hover:bg-linear-to-br hover:from-white hover:to-yellow-100 focus-within:bg-linear-to-br focus-within:from-white focus-within:to-yellow-100">
+                            <div class="mb-4 grid size-10 place-items-center rounded-md bg-yellow-100"><svg class="size-5" aria-hidden="true"><use href="#icon-search"></use></svg></div>
+                            <h3 class="text-base leading-tight font-bold">Buyer and Supplier Enquiry</h3>
+                            <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600">Tell us what you want to buy or supply and what your next trade opportunity looks like.</p>
+                            <a href="#business-enquiry-form" data-business-topic="buyer-supplier" class="mt-4 inline-flex w-fit items-center gap-2 rounded-sm text-sm font-bold underline decoration-gold underline-offset-4">Prepare an enquiry <svg class="size-4" aria-hidden="true"><use href="#icon-arrow"></use></svg></a>
+                        </li>
+                        <li class="flex flex-col rounded-lg border border-slate-200 bg-white p-5 hover:bg-linear-to-br hover:from-white hover:to-yellow-100 focus-within:bg-linear-to-br focus-within:from-white focus-within:to-yellow-100">
+                            <div class="mb-4 grid size-10 place-items-center rounded-md bg-yellow-100"><svg class="size-5" aria-hidden="true"><use href="#icon-file"></use></svg></div>
+                            <h3 class="text-base leading-tight font-bold">Business Registration &amp; Partnership</h3>
+                            <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600">Introduce your business and describe the role you would like to play in a potential partnership.</p>
+                            <a href="#business-enquiry-form" data-business-topic="partnership" class="mt-4 inline-flex w-fit items-center gap-2 rounded-sm text-sm font-bold underline decoration-gold underline-offset-4">Start a partnership enquiry <svg class="size-4" aria-hidden="true"><use href="#icon-arrow"></use></svg></a>
+                        </li>
+                    </ul>
+                </section>
+            </div>
+
+            <!-- Why businesses choose Neon -->
+            <div id="why-neon" class="scroll-mt-19 bg-ink text-white">
+                <section class="site-width py-14 lg:py-19" aria-labelledby="why-neon-title">
+                    <div class="mb-8 max-w-2xl">
+                        <h2 id="why-neon-title" class="text-3xl font-bold tracking-tight sm:text-4xl">Why Businesses Choose Neon</h2>
+                        <p class="mt-4 max-w-xl text-base leading-relaxed text-slate-300">Clear specifications, agreed responsibilities and regular updates help keep a trade enquiry moving through sourcing, freight and delivery.</p>
+                    </div>
+                    <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+                        <li class="rounded-lg border border-white/15 bg-white/5 p-5">
+                            <svg class="mb-4 size-6 text-yellow-300" aria-hidden="true"><use href="#icon-file"></use></svg>
+                            <h3 class="text-base leading-tight font-bold">Professional Business Approach</h3>
+                            <p class="mt-2 text-sm leading-relaxed text-slate-300">Define responsibilities, specifications and order milestones before work begins.</p>
+                        </li>
+                        <li class="rounded-lg border border-white/15 bg-white/5 p-5">
+                            <svg class="mb-4 size-6 text-yellow-300" aria-hidden="true"><use href="#icon-globe"></use></svg>
+                            <h3 class="text-base leading-tight font-bold">Global Trade Connectivity</h3>
+                            <p class="mt-2 text-sm leading-relaxed text-slate-300">Coordinate buyer, supplier and freight handoffs across origin and destination markets.</p>
+                        </li>
+                        <li class="rounded-lg border border-white/15 bg-white/5 p-5">
+                            <svg class="mb-4 size-6 text-yellow-300" aria-hidden="true"><use href="#icon-search"></use></svg>
+                            <h3 class="text-base leading-tight font-bold">Quality-focused Operations</h3>
+                            <p class="mt-2 text-sm leading-relaxed text-slate-300">Use the buyer’s agreed specifications to guide sample reviews and inspection planning.</p>
+                        </li>
+                        <li class="rounded-lg border border-white/15 bg-white/5 p-5">
+                            <svg class="mb-4 size-6 text-yellow-300" aria-hidden="true"><use href="#icon-message"></use></svg>
+                            <h3 class="text-base leading-tight font-bold">Transparent Communication</h3>
+                            <p class="mt-2 text-sm leading-relaxed text-slate-300">Share quotations, decisions and shipment updates so each party can follow progress.</p>
+                        </li>
+                        <li class="rounded-lg border border-white/15 bg-white/5 p-5">
+                            <svg class="mb-4 size-6 text-yellow-300" aria-hidden="true"><use href="#icon-settings"></use></svg>
+                            <h3 class="text-base leading-tight font-bold">Customer-oriented Solutions</h3>
+                            <p class="mt-2 text-sm leading-relaxed text-slate-300">Plan sourcing, freight and delivery around the cargo, destination and timing that matter to the buyer.</p>
+                        </li>
+                        <li class="rounded-lg border border-white/15 bg-white/5 p-5">
+                            <svg class="mb-4 size-6 text-yellow-300" aria-hidden="true"><use href="#icon-layers"></use></svg>
+                            <h3 class="text-base leading-tight font-bold">Reliable Business Coordination</h3>
+                            <p class="mt-2 text-sm leading-relaxed text-slate-300">Track open items and handoffs from the purchase discussion to delivery confirmation.</p>
+                        </li>
+                    </ul>
+                </section>
+            </div>
+
+            <!-- Business feedback -->
+            <div id="business-feedback" class="scroll-mt-19 bg-white">
+                <section class="site-width grid gap-8 py-14 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-16 lg:py-19" aria-labelledby="business-feedback-title">
+                    <div class="max-w-lg">
+                        <h2 id="business-feedback-title" class="text-3xl font-bold tracking-tight sm:text-4xl">Trust &amp; Business Feedback</h2>
+                        <p class="mt-4 text-base leading-relaxed text-slate-600">No approved testimonials or reviews appear here yet. These are the types of feedback that can help prospective customers evaluate a business relationship.</p>
+                    </div>
+                    <ul class="divide-y divide-slate-200 rounded-lg border border-slate-200">
+                        <li class="flex items-start gap-4 px-4 py-5 sm:px-6">
+                            <span class="grid size-9 shrink-0 place-items-center rounded-full bg-yellow-100 text-ink"><svg class="size-5" aria-hidden="true"><use href="#icon-check"></use></svg></span>
+                            <div>
+                                <h3 class="text-base leading-tight font-bold">Client Testimonials</h3>
+                                <p class="mt-1.5 text-sm leading-relaxed text-slate-600">First-hand accounts of completed work can help buyers understand what to expect.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4 px-4 py-5 sm:px-6">
+                            <span class="grid size-9 shrink-0 place-items-center rounded-full bg-yellow-100 text-ink"><svg class="size-5" aria-hidden="true"><use href="#icon-check"></use></svg></span>
+                            <div>
+                                <h3 class="text-base leading-tight font-bold">Business Partner Feedback</h3>
+                                <p class="mt-1.5 text-sm leading-relaxed text-slate-600">Feedback from suppliers and logistics partners can highlight how trade handoffs are coordinated.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4 px-4 py-5 sm:px-6">
+                            <span class="grid size-9 shrink-0 place-items-center rounded-full bg-yellow-100 text-ink"><svg class="size-5" aria-hidden="true"><use href="#icon-check"></use></svg></span>
+                            <div>
+                                <h3 class="text-base leading-tight font-bold">Customer Experiences</h3>
+                                <p class="mt-1.5 text-sm leading-relaxed text-slate-600">Accounts of sourcing, documentation and delivery can show how an enquiry progressed.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4 px-4 py-5 sm:px-6">
+                            <span class="grid size-9 shrink-0 place-items-center rounded-full bg-yellow-100 text-ink"><svg class="size-5" aria-hidden="true"><use href="#icon-check"></use></svg></span>
+                            <div>
+                                <h3 class="text-base leading-tight font-bold">Verified Reviews</h3>
+                                <p class="mt-1.5 text-sm leading-relaxed text-slate-600">Public reviews belong here once their source and permission to publish are confirmed.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+            </div>
+
+            <!-- Global business enquiry and call to action -->
+            <div id="business-enquiry" class="scroll-mt-19 border-t border-yellow-200 bg-yellow-50">
+                <section class="site-width grid gap-8 py-14 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-12 lg:py-19" aria-labelledby="business-enquiry-title">
+                    <div>
+                        <h2 id="business-enquiry-title" class="max-w-xl text-3xl font-bold tracking-tight sm:text-4xl">Ready to Start Your Global Trade Journey?</h2>
+                        <p class="mt-4 max-w-xl text-base leading-relaxed text-slate-600">Choose an enquiry type and put your requirements into a brief you can save and share.</p>
+                        <ul class="mt-7 grid gap-3 sm:grid-cols-2">
+                            <li>
+                                <a href="#business-enquiry-form" data-business-topic="quote" class="block h-full rounded-lg border border-yellow-200 bg-white p-4 transition-colors hover:border-gold hover:bg-yellow-100">
+                                    <span class="flex items-start justify-between gap-2 text-sm font-bold">Request a Business Quote <svg class="size-4 shrink-0" aria-hidden="true"><use href="#icon-arrow"></use></svg></span>
+                                    <span class="mt-2 block text-sm leading-relaxed text-slate-600">Share the goods or services you need, expected volume and target timing.</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#business-enquiry-form" data-business-topic="partnership" class="block h-full rounded-lg border border-yellow-200 bg-white p-4 transition-colors hover:border-gold hover:bg-yellow-100">
+                                    <span class="flex items-start justify-between gap-2 text-sm font-bold">Become a Business Partner <svg class="size-4 shrink-0" aria-hidden="true"><use href="#icon-arrow"></use></svg></span>
+                                    <span class="mt-2 block text-sm leading-relaxed text-slate-600">Introduce your company and describe how you’d like to work together.</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#business-enquiry-form" data-business-topic="trade" class="block h-full rounded-lg border border-yellow-200 bg-white p-4 transition-colors hover:border-gold hover:bg-yellow-100">
+                                    <span class="flex items-start justify-between gap-2 text-sm font-bold">Submit Import / Export Enquiry <svg class="size-4 shrink-0" aria-hidden="true"><use href="#icon-arrow"></use></svg></span>
+                                    <span class="mt-2 block text-sm leading-relaxed text-slate-600">Outline your product, trade direction and intended route.</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#business-enquiry-form" data-business-topic="contact" class="block h-full rounded-lg border border-yellow-200 bg-white p-4 transition-colors hover:border-gold hover:bg-yellow-100">
+                                    <span class="flex items-start justify-between gap-2 text-sm font-bold">Contact Neon <svg class="size-4 shrink-0" aria-hidden="true"><use href="#icon-arrow"></use></svg></span>
+                                    <span class="mt-2 block text-sm leading-relaxed text-slate-600">Prepare a message about your business or shipment question.</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="self-start rounded-xl border border-yellow-200 bg-white p-5 shadow-sm sm:p-7">
+                        <h3 id="business-form-title" class="text-xl font-bold tracking-tight">Business enquiry brief</h3>
+                        <p id="business-form-help" class="mt-2 text-sm leading-relaxed text-slate-600">Download a copy for your records. Your details stay in this browser until you choose to share the file.</p>
+                        <form id="business-enquiry-form" class="mt-5 scroll-mt-24 space-y-3.5" aria-labelledby="business-form-title" aria-describedby="business-form-help">
+                            <label class="field">Enquiry type
+                                <select name="topic" required>
+                                    <option value="quote">Business quote</option>
+                                    <option value="partnership">Business partnership</option>
+                                    <option value="trade">Import / export enquiry</option>
+                                    <option value="buyer-supplier">Buyer / supplier enquiry</option>
+                                    <option value="contact">General enquiry</option>
+                                </select>
+                            </label>
+                            <label class="field">Company<input name="company" autocomplete="organization" maxlength="120" required></label>
+                            <label class="field">Work email <span class="font-normal text-slate-600">(optional)</span><input type="email" name="email" autocomplete="email" maxlength="254"></label>
+                            <label class="field">Enquiry details<textarea name="details" rows="3" maxlength="2000" required></textarea></label>
+                            <button type="submit" class="action w-full bg-yellow-300 text-ink hover:bg-yellow-200" disabled>Download business brief <svg class="size-4" aria-hidden="true"><use href="#icon-download"></use></svg></button>
+                            <p id="business-enquiry-status" class="text-center text-sm text-slate-700 empty:hidden" role="status"></p>
+                            <noscript><p class="text-sm text-slate-700">Enable JavaScript to download your enquiry brief.</p></noscript>
+                        </form>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <!-- Corporate footer -->
+        <div class="bg-ink text-white">
+            <footer class="border-t border-white/15">
+                <nav class="site-width grid grid-cols-2 gap-x-6 gap-y-9 py-11 lg:grid-cols-4 lg:py-14" aria-label="Footer navigation">
+                    <div>
+                        <h2 class="text-sm font-bold tracking-wide text-yellow-300">Explore Neon</h2>
+                        <ul class="mt-4 space-y-3 text-sm text-slate-200">
+                            <li><a class="rounded-sm hover:text-yellow-300 hover:underline" href="#home">Home</a></li>
+                            <li><a class="rounded-sm hover:text-yellow-300 hover:underline" href="#why-neon">About Neon</a></li>
+                            <li><a class="rounded-sm hover:text-yellow-300 hover:underline" href="#products">Product Portfolio</a></li>
+                            <li><a class="rounded-sm hover:text-yellow-300 hover:underline" href="#global-network">Global Buyers &amp; Suppliers</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h2 class="text-sm font-bold tracking-wide text-yellow-300">Trade Services</h2>
+                        <ul class="mt-4 space-y-3 text-sm text-slate-200">
+                            <li><a class="rounded-sm hover:text-yellow-300 hover:underline" href="#services">Our Services</a></li>
+                            <li><a class="rounded-sm hover:text-yellow-300 hover:underline" href="#procurement">Procurement Solutions</a></li>
+                            <li><a class="rounded-sm hover:text-yellow-300 hover:underline" href="#warehousing">Warehousing &amp; Distribution</a></li>
+                            <li><a class="rounded-sm hover:text-yellow-300 hover:underline" href="#customs-compliance">Customs &amp; Trade Compliance</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h2 class="text-sm font-bold tracking-wide text-yellow-300">Trade Resources</h2>
+                        <ul class="mt-4 space-y-3 text-sm text-slate-200">
+                            <li><a class="rounded-sm hover:text-yellow-300 hover:underline" href="#documentation">Documentation &amp; Compliance</a></li>
+                            <li><a class="rounded-sm hover:text-yellow-300 hover:underline" href="#quality-assurance">Quality Assurance</a></li>
+                            <li><a class="rounded-sm hover:text-yellow-300 hover:underline" href="#how-it-works">How It Works</a></li>
+                            <li><a class="rounded-sm hover:text-yellow-300 hover:underline" href="#business-feedback">Business Feedback</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h2 class="text-sm font-bold tracking-wide text-yellow-300">Work With Neon</h2>
+                        <ul class="mt-4 space-y-3 text-sm text-slate-200">
+                            <li><a class="rounded-sm hover:text-yellow-300 hover:underline" href="#business-enquiry-form" data-business-topic="quote">Request a Business Quote</a></li>
+                            <li><a class="rounded-sm hover:text-yellow-300 hover:underline" href="#business-enquiry-form" data-business-topic="partnership">Become a Business Partner</a></li>
+                            <li><a class="rounded-sm hover:text-yellow-300 hover:underline" href="#business-enquiry-form" data-business-topic="trade">Import / Export Enquiry</a></li>
+                            <li><a class="rounded-sm hover:text-yellow-300 hover:underline" href="#business-enquiry-form" data-business-topic="contact">Contact Neon</a></li>
+                        </ul>
+                    </div>
+                </nav>
+                <div class="border-t border-white/15">
+                    <div class="site-width flex flex-wrap items-center justify-between gap-5 py-6">
+                        <div class="inline-flex select-none items-center gap-3">
+                            <img src="./assets/logo.svg" alt="" loading="lazy" width="32" height="32" draggable="false">
+                            <span class="text-4xl leading-none font-extrabold tracking-tight">NEON</span>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-x-9 gap-y-4">
+                            <div>
+                                <p class="mb-2 text-xs font-bold tracking-wide text-slate-200">Social channels</p>
+                                <ul class="flex items-center gap-2 text-slate-300" aria-label="Social platforms">
+                                    <li>
+                                        <span class="grid size-9 place-items-center rounded-md border border-white/20" role="img" aria-label="YouTube">
+                                            <svg class="size-[1.125rem]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor" stroke="none"/></svg>
+                                        </span>
+                                    </li>
+                                    <li>
+                                        <span class="grid size-9 place-items-center rounded-md border border-white/20" role="img" aria-label="Facebook">
+                                            <svg class="size-[1.125rem]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 3h-3a5 5 0 0 0-5 5v2H7v4h3v7h4v-7h3l1-4h-4V8a1 1 0 0 1 1-1h3z"/></svg>
+                                        </span>
+                                    </li>
+                                    <li>
+                                        <span class="grid size-9 place-items-center rounded-md border border-white/20" role="img" aria-label="LinkedIn">
+                                            <svg class="size-[1.125rem]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="4" height="12" rx=".5"/><circle cx="5" cy="5" r="2"/><path d="M11 21V9h4v2a4 4 0 0 1 7 3v7h-4v-6a1.5 1.5 0 0 0-3 0v6z"/></svg>
+                                        </span>
+                                    </li>
+                                    <li>
+                                        <span class="grid size-9 place-items-center rounded-md border border-white/20" role="img" aria-label="Instagram">
+                                            <svg class="size-[1.125rem]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>
+                                        </span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <a href="#home" class="inline-flex items-center gap-2 rounded-sm text-sm font-semibold text-slate-200 hover:text-yellow-300">Back to top <svg class="size-4" aria-hidden="true"><use href="#icon-up"></use></svg></a>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+    <script type="module" src="./main.js"></script>
+</body>
+</html>
+
